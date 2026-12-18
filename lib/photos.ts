@@ -22,7 +22,7 @@ export const photos: Photo[] = [
   },
   {
     src: "/images/dad-and-me.jpeg",
-    alt: "Dad and Ace squishing cheeks for a selfie, peace sign up",
+    alt: "Uncle and Ace squishing cheeks for a selfie, peace sign up",
     tone: "blush",
     tilt: -1,
   },

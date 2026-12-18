@@ -29,7 +29,7 @@ const milestones: Milestone[] = [
   {
     age: "Age 3",
     title: "Best mates",
-    body: "Cheek-to-cheek selfies with Dad. Two peace signs, one very serious pout and a restaurant full of people watching.",
+    body: "Cheek-to-cheek selfies with Uncle. Two peace signs, one very serious pout and a restaurant full of people watching.",
     photoIndex: 2,
   },
   {
